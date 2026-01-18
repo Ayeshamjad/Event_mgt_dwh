@@ -1,0 +1,130 @@
+fact booking
+    booking_id /pk
+    client_id /fk table client
+    client_rep_id /fk table client_rep
+    event_id /fk table event
+    date_id
+    chargers number
+
+    dim client
+        client_id /pk
+        client_type
+        name
+
+    client_rep
+        client_rep_id /pk
+        client_rep_name
+        phone_num
+        emergency_num
+        email
+
+    event
+        event_id /pk
+        event_type
+        event_discp
+    
+    fbookingActivity
+        fbookinG activity /pk
+        booking_id /pk
+        activity_id
+        supervisor_id
+        charges
+        date_id date
+
+        activity
+            type
+            description
+        
+        supervisor
+            type
+            contratct start date 
+            contract end date
+            name
+            salary
+
+    fact booking facility
+        booking_id /pk
+        supervisor_id
+        date_id date
+        facility id
+
+        dimension facility
+            city
+            type
+            description
+
+    fact accommodation
+        supervisor_id
+        booking_id /pk
+        date_id date
+        accommodation_id
+
+        dimension accomodation
+           type
+           description  
+    
+fact booking
+    booking_id /pk
+    client_id /fk table client
+    client_rep_id /fk table client_rep
+    event_id /fk table event
+    date_id
+    chargers number
+
+    dim client
+        client_id /pk
+        client_type
+        name
+
+    client_rep
+        client_rep_id /pk
+        client_rep_name
+        phone_num
+        emergency_num
+        email
+
+    event
+        event_id /pk
+        event_type
+        event_discp
+    
+    fbookingActivity
+        fbookinG activity /pk
+        booking_id /pk
+        activity_id
+        supervisor_id
+        charges
+        date_id date
+
+        activity
+            type
+            description
+        
+        supervisor
+            type
+            contratct start date 
+            contract end date
+            name
+            salary
+
+    fact booking facility
+        booking_id /pk
+        supervisor_id
+        date_id date
+        facility id
+
+        dimension facility
+            city
+            type
+            description
+
+    fact accommodation
+        supervisor_id
+        booking_id /pk
+        date_id date
+        accommodation_id
+
+        dimension accomodation
+           type
+           description  
+    
